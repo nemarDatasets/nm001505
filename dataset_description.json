@@ -1,0 +1,34 @@
+{
+  "Name": "Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "lu, chong"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/3r8x3zh458.3",
+    "https://data.mendeley.com/datasets/3r8x3zh458/3",
+    "https://doi.org/10.1155/np/1456201"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ee5138b20f",
+      "CodeURL": "https://github.com/nemarDatasets/nm000765/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/3r8x3zh458/3",
+      "DOI": "10.17632/3r8x3zh458.3",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1155/np/1456201).",
+  "EthicsApprovals": [
+    "The study was approved by the Institutional Ethical Committee of Tongji Hospital (ID: TJ-IRB202404052)."
+  ],
+  "Version": "1.0.0"
+}

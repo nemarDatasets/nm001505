@@ -1,0 +1,12 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "group": {
+    "Description": "Upstream folder the recording came from: 'aphasia' (patients with poststroke aphasia) or 'control' (healthy adults)",
+    "Levels": {
+      "aphasia": "patients with poststroke aphasia",
+      "control": "healthy adults"
+    }
+  }
+}

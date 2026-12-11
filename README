@@ -1,0 +1,107 @@
+# Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1155%2Fnp%2F1456201-blue)](https://doi.org/10.1155/np/1456201)
+
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+
+## Original description (repository metadata, shortened)
+
+There are a total of 30 data points here, including 15 for aphasia and 15 for the control
+
+
+## Citation and contact
+
+lu, chong. "Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks". https://data.mendeley.com/datasets/3r8x3zh458/3. This deposit is a preserving BIDS structure BIDS conversion of that release.
+
+## Source
+
+- Repository: mendeley (mendeley:3r8x3zh458)
+- Dataset DOI: https://doi.org/10.17632/3r8x3zh458.3
+- URL: https://data.mendeley.com/datasets/3r8x3zh458/3
+- Creators (repository metadata): lu, chong
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1155/np/1456201 (Unveiling Cognitive Interference: fNIRS Insights Into Poststroke Aphasia During Stroop Tasks) [paper link (confirmed, reverse;title)]
+
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
+- Ethics approvals recorded in dataset_description.json: The study was approved by the Institutional Ethical Committee of Tongji Hospital (ID: TJ-IRB202404052)..
+
+
+## At a glance
+
+- 30 participant(s); 30 SNIRF recording(s); task(s): stroop; device (sidecar): Wuhan Znion Technology Co., Ltd.; sampling 10.0 Hz (conversion is preserving BIDS structure; details in Conversion below).
+
+## Contents of this copy
+
+- Recordings converted: 30 of 30 selected (table files in the release); subjects: 30; total duration: 3.552 h.
+- fNIRS recording files found by the census, by format: {'table': 30}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 31, 'ds_store': 1, 'm': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): stroop.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3180}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 30 converted subjects with columns participant_id and group (aphasia for sub-A01 through sub-A15; control for sub-C01 through sub-C15, derived from the source folder names). No personal identifiers (names, ages, or dates) from upstream CSV headers were carried over.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "A total of 15 healthy adults (11 males and 4 females) and 15 patients with poststroke aphasia (10 males and 5 females) participated in this study."
+- Paper text on age range (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Healthy subjects were included based on the following criteria: aged 18–85, native Mandarin speakers, with a minimum of an elementary school education, and no h"
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "A total of 15 healthy adults (11 males and 4 females) and 15 patients with poststroke aphasia (10 males and 5 females) participated in this study."
+- Census value, population: clinical: stroke (source: metadata text).
+
+## Conversion
+
+- Each upstream CSV (Hitachi-style export, Mode 53) becomes one SNIRF file: 53 channels x 2 wavelengths = 106 raw light-intensity columns, written as continuous-wave amplitude; values unchanged; time = (sample index - 1) x the stated 0.1 s sampling period (10 Hz).
+- Channel map: from the release's position file 53.csv (channel, source number 1-16, detector letter A-P), following the authors' own Matlab script in the release: detector letters A-P become detectors 1-16. 16 sources, 16 detectors.
+- SNIRF header screening: all 30 BIDS SNIRF files under sub-*/nirs/ have metaDataTags/SubjectID set solely to the BIDS participant labels (A01-A15, C01-C15) with no free-text participant strings, and MeasurementDate/MeasurementTime set to 'unknown'.
+- Not carried over: the CSV header's ID, Name, Age, Sex, Date fields and the clock-time column; the BodyMovement, RemovalMark and PreScan columns (all zero in every file).
+- Earlier versions (up to 1.0.10) used S<k>_D<k> = channel k (53 sources x 53 detectors) with no positions; code/ documents that earlier converter and does not produce the 1.0.11 files.
+
+## Optode positions
+
+- Positions (mm) from 53.csv are stored in each SNIRF probe group (LengthUnit mm) and in optodes.tsv. The release has one position file, which the authors' script applies to every recording; per-participant positions are not given. The head landmarks listed in 53.csv (ears, nasion, back, top) are not stored.
+- The release does not state the coordinate frame; coordsystem.json uses NIRSCoordinateSystem "Other", units mm, with a description.
+
+## Events
+
+- 900 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Events come from the Mark column (codes 1, 2, 3; 10 marks each per file). The meaning of the codes (Stroop conditions) is not stated in the release; trial_type and value are the raw code; durations are written as 0 (the paper: words stayed on screen until the response, at most 4 s).
+
+## Known gaps
+
+- Stroop condition names for Mark codes 1/2/3 not stated (the paper: 10 neutral, 10 incongruent, 10 congruent trials per run).
+- Physical unit of the exported light-intensity values not stated.
+- Coordinate frame of the optode positions not stated.
+- The CSV header row 'Exception Ch' has one 0/1 flag per channel; its meaning is not documented.
+
+## Wavelengths
+
+- The files state 690 and 830 nm (header row 'Wave[nm]' and every column label, e.g. CH1(690.0), in all 30 files). The paper's methods text states 760 and 850 nm ("The device operates at wavelengths of 760 and 850 nm"). The files' values are the ones stored here.
+
+## Ethics approval and recording dates
+
+- The paper states: "The study was approved by the Institutional Ethical Committee of Tongji Hospital (ID: TJ-IRB202404052)." The paper gives no approval date. Tongji Hospital IRB numbers have the form TJ-IRB + year + month + sequence (for example TJ-IRB202405050 approved 2024-05-27 and TJ-IRB202407127 approved 2024-07-29, per ChiCTR records), so this number corresponds to April 2024.
+- The CSV headers date the 30 recordings from 26 January 2024 to 13 April 2024 (24 of 30 before 1 April 2024). The dates are not copied into this dataset.
+
+## Source data, code and quality checks (version 1.0.1)
+
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+
+## Paper and verification
+
+- Paper: Chong Lu (first author) (2025). Unveiling Cognitive Interference: fNIRS Insights Into Poststroke Aphasia During Stroop Tasks. Neural Plasticity. https://doi.org/10.1155/np/1456201
+- Association with this dataset: confirmed (data statement: Mendeley record 10.17632/3r8x3zh458.3 carries the paper's title / deposit ReferencesAndLinks https://doi.org/10.17632/3r8x3zh458.3 and https://d [...]; N: 15 healthy adults + 15 post-stroke aphasia patients = 30 / deposit 30 sub-* folders, 30 recordings; task: Stroop task / deposit TaskName stroop; device: Znion 53-channel, 760/850 nm, 10 Hz / deposit 53 pairs; 10 Hz; file header wavelengths 690/830 (Hitachi-style csv); no Manufacturer; authors: Chong Lu (first author), 2025 / deposit Authors: lu, chong).
+- Checked against this deposit at commit b03a6ae0e7b9 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Agrees (3): device.sampling_rate_hz (10); placement.n_channels (53); participants.n (30).
+- Filled in from the paper (3): Manufacturer = Znion in *_nirs.json (30 files) (doi:10.1155/np/1456201, page 4, paragraph 23; note: Wuhan Znion Technology Co., Ltd.); NIRSPlacementScheme = montage guided by the 10-20 system, with reference to Fp1, Fp2, over prefrontal lobe, temporal lobe (see README) in *_nirs.json (30 files) (doi:10.1155/np/1456201, page 4, paragraph 24; rule: descriptive); EthicsApprovals = The study was approved by the Institutional Ethical Committee of Tongji Hospital (ID: TJ-IRB202404052). in dataset_description.json (doi:10.1155/np/1456201, page 3, paragraph 15).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (30); placement.regions (prefrontal lobe, temporal lobe); participants.age_mean (aphasia: 54; controls: 52); participants.age_sd (aphasia: 13; controls: 17); participants.age_range (18, 85); participants.age_unit (years); participants.population (adults, patients: post-stroke aphasia).
+- Disagrees (1): device.wavelengths_nm: deposit 690, 830, paper 760, 850. The data were kept; see Known issues.
+- Ethics (paper): "The study was approved by the Institutional Ethical Committee of Tongji Hospital (ID: TJ-IRB202404052)." (doi:10.1155/np/1456201, page 3, paragraph 15); consent: "all participants provided informed consent before participating".
+
+## Known issues
+
+- Paper/report check, device.wavelengths_nm: the paper states 760, 850 (doi:10.1155/np/1456201, page 4, paragraph 24); the deposited data show 690, 830. The data were kept as released (raw data are the reference).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 30 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

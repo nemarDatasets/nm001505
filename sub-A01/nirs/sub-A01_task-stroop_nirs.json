@@ -1,0 +1,18 @@
+{
+    "TaskName": "stroop",
+    "Manufacturer": "Wuhan Znion Technology Co., Ltd.",
+    "PowerLineFrequency": "n/a",
+    "SamplingFrequency": 10.0,
+    "SoftwareFilters": "n/a",
+    "RecordingDuration": 432.9,
+    "RecordingType": "continuous",
+    "EEGChannelCount": 0,
+    "EOGChannelCount": 0,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "NIRSChannelCount": 106,
+    "NIRSSourceOptodeCount": 16,
+    "NIRSDetectorOptodeCount": 16
+}

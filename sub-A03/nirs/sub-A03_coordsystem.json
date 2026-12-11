@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions (mm) from the release's position file 53.csv (POS file zlhk-53), one layout applied to all recordings as in the authors' conversion script. The release does not state the coordinate frame, origin or axis orientation."
+}
