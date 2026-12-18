@@ -1,11 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing a Stroop task, collected to examine cognitive interference in post-stroke aphasia. Data are stored in SNIRF format with 106 channels sampled at 10 Hz and organized according to BIDS-NIRS. It is a BIDS conversion of a public Mendeley Data release.",
+  "methods_description": "fNIRS data were recorded with 106 channels at a 10 Hz sampling rate while participants performed a Stroop task. The study was approved by the Institutional Ethical Committee of Tongji Hospital.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "lu, chong": {
       "orcid": "0009-0003-2375-1499"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Aphasia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001037"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Stroop task"
+    },
+    {
+      "term": "cognitive interference"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/3r8x3zh458.3",
@@ -28,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "110 MB (31 files)"
   ],
@@ -44,35 +67,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 participants, 15 with post-stroke aphasia and 15 healthy controls, performing a Stroop task. It supports investigation of cognitive interference and prefrontal hemodynamic responses in aphasia. Data are provided in BIDS-NIRS format (SNIRF) with 53 channels sampled at 10 Hz, with optode positions and event markers.",
-  "methods_description": "fNIRS was recorded with a 53-channel continuous-wave system (16 sources, 16 detectors) at 10 Hz while participants performed a Stroop task with neutral, incongruent and congruent trials. Original CSV exports were converted to SNIRF files with optode positions taken from the release's position file. The study was approved by the Tongji Hospital ethics committee.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Aphasia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001037"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "Stroop task"
-    },
-    {
-      "term": "cognitive interference"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "2cf091d6da4d3e9caa8472711985bfc16720a8aa7e79977a034418cfac17fc16"
+  "source_hash": "d826fde7019230dd70981abd930478b3d6fa52e6eeef27bf51cc58f951dba165"
 }
