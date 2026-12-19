@@ -1,3 +1,6 @@
+1.0.2 2026-12-19
+  - Documented in README that Stroop condition mappings (neutral/congruent/incongruent) cannot be recovered from the released event labels.
+
 1.0.1 2026-12-18
   - Updated README with factual dataset summary matching exact file counts (30 participants, 30 recordings, NIRS, SNIRF, 106 channels, 10.0 Hz).
 
