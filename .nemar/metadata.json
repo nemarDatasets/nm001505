@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing a Stroop task, collected to examine cognitive interference in post-stroke aphasia. Data are stored in SNIRF format with 106 channels sampled at 10 Hz and organized according to BIDS-NIRS. It is a BIDS conversion of a public Mendeley Data release.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing a Stroop task, collected to examine cognitive interference in post-stroke aphasia. Data are stored in SNIRF format with 106 channels sampled at 10 Hz and converted to BIDS-NIRS from the original public release.",
   "methods_description": "fNIRS data were recorded with 106 channels at a 10 Hz sampling rate while participants performed a Stroop task. The study was approved by the Institutional Ethical Committee of Tongji Hospital.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -16,6 +16,15 @@
       "term": "fNIRS"
     },
     {
+      "term": "Stroop task"
+    },
+    {
+      "term": "post-stroke aphasia"
+    },
+    {
+      "term": "cognitive interference"
+    },
+    {
       "term": "Aphasia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001037"
@@ -26,10 +35,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
     },
     {
-      "term": "Stroop task"
-    },
-    {
-      "term": "cognitive interference"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -70,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d826fde7019230dd70981abd930478b3d6fa52e6eeef27bf51cc58f951dba165"
+  "source_hash": "af554562c065c9f9092590f7875a2b4fdc2ab58f0a9fd779c1c81649dbe3cf26"
 }
