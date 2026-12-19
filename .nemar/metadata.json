@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Unveiling Cognitive Interference: fNIRS Insights into Post-Stroke Aphasia during Stroop Tasks",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing a Stroop task, collected to examine cognitive interference in post-stroke aphasia. Data are stored in SNIRF format with 106 channels sampled at 10 Hz and converted to BIDS-NIRS from the original public release.",
-  "methods_description": "fNIRS data were recorded with 106 channels at a 10 Hz sampling rate while participants performed a Stroop task. The study was approved by the Institutional Ethical Committee of Tongji Hospital.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing a Stroop task, used to investigate cognitive interference in post-stroke aphasia. Data were converted to BIDS-NIRS in SNIRF format, with 106 channels sampled at 10 Hz. The source paper describes neutral, congruent, and incongruent Stroop conditions.",
+  "methods_description": "fNIRS recordings (106 channels, 10 Hz sampling rate) were acquired during a Stroop task in a single session per participant and stored in SNIRF format. The public release was converted to BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,12 +19,6 @@
       "term": "Stroop task"
     },
     {
-      "term": "post-stroke aphasia"
-    },
-    {
-      "term": "cognitive interference"
-    },
-    {
       "term": "Aphasia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001037"
@@ -33,6 +27,9 @@
       "term": "Stroke",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "cognitive interference"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -78,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "af554562c065c9f9092590f7875a2b4fdc2ab58f0a9fd779c1c81649dbe3cf26"
+  "source_hash": "d747501432c772f3c8c6794e0d525722694e74b12cfaf4107602390eb3f48f26"
 }
